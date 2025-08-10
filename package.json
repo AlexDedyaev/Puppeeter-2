@@ -1,0 +1,24 @@
+{
+    "name": "jsaqa_3_3",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "jest --runInBand",
+        "cucumber": "cucumber-js"
+    },
+    "author": "Alex Dedyaev",
+    "license": "ISC",
+    "dependencies": {
+        "@cucumber/cucumber": "^12.1.0",
+        "chai": "^4.5.0",
+        "cucumber": "^6.0.7",
+        "jest": "^27.3.1",
+        "jest-puppeteer": "^11.0.0",
+        "npm": "^11.0.0",
+        "puppeteer": "^24.16.0"
+    },
+    "directories": {
+        "lib": "lib"
+    },
+    "description": ""
+}
